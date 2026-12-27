@@ -1,8 +1,10 @@
 {
- "version": "0.20",
- "name": "Beta 2",
+ "version": "0.22",
+ "name": "Beta 2.2",
  "base": "0.20",
- "file": "",
- "note": "Beta 2 is out. Get it from the website.",
+ "file": "flopfc-0.22.pck",
+ "bytes": 3187468,
+ "sha256": "f103d57d07006a3f39fcd61d7a675b23202ffe2502c4435556b6cca2a4be81d0",
+ "note": "Bit and Pixie get power moves of their own: Brick Breaker and Lag Spike. The computer is easier to beat, and goals sound better.",
  "page": "https://7thdaysoftware.com/games/flop-fc/"
 }
